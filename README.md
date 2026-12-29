@@ -14,7 +14,7 @@ Python | Git & GitHub | APIs | HTML/CSS | Problem Solving
 - Task 1 - Beginner Python Projects
 
 ### 📫 Connect
-- LinkedIn: linkedin.com/in/ayodele-lawal
+- LinkedIn: https://www.linkedin.com/in/lawal-ayodele-a9aa53247?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Email: lawalayodeleisrael@gmail.com
 
 Always open to internships, junior roles, and collaborations.
